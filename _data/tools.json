@@ -4034,6 +4034,14 @@
     "featured": false
   },
   {
+    "name": "Random Animal Generator",
+    "url": "https://randomanimalgenerator.one/",
+    "description": "Free random animal generator showing a licensed photo, its English name and a short fact, with filters for mammals, birds, ocean, reptiles and extinct animals.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
