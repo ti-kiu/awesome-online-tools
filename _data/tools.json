@@ -1907,6 +1907,14 @@
     "featured": false
   },
   {
+    "name": "InkPreview",
+    "url": "https://inkpreview.co/",
+    "description": "AI tattoo generator that creates designs from a description or photo and previews them on a photo of your body before you visit an artist.",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
